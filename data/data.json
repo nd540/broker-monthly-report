@@ -122943,9 +122943,9 @@
       ]
     },
     "2026-12": {
-      "updatedAt": "2026-12-11",
+      "updatedAt": "2026-12-12",
       "monthRange": "12-01 ~ 12-31",
-      "count": 252,
+      "count": 253,
       "items": [
         {
           "type": "策略",
@@ -127105,6 +127105,21 @@
             "化学制品"
           ],
           "url": "https://pdf.dfcfw.com/pdf/H3_AP202612101832588921_1.pdf"
+        },
+        {
+          "type": "个股研报",
+          "broker": "中邮证券",
+          "title": "全球领先的智能控制方案提供商",
+          "date": "2026-12-12",
+          "stock": "拓邦股份",
+          "stockCode": "002139",
+          "rating": "买入",
+          "summary": "",
+          "content": "",
+          "sectors": [
+            "消费电子"
+          ],
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202612121832655967_1.pdf"
         }
       ]
     }
